@@ -81,7 +81,7 @@
     <Reference Include="DevExpress.Xpf.Dashboard.v26.1" />
     <Reference Include="DevExpress.Xpf.Docking.v26.1" />
     <Reference Include="DevExpress.Xpf.Gantt.v26.1" />
-    <Reference Include="DevExpress.Xpf.Layout.v26.1.Core, Version=26.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Layout.v26.1.Core, Version=26.1.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
     <Reference Include="DevExpress.Xpf.Controls.v26.1" />
     <Reference Include="DevExpress.Xpf.Printing.v26.1" />
     <Reference Include="DevExpress.Xpf.Grid.v26.1" />
